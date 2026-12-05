@@ -1,0 +1,13 @@
+# Kompiliertes Programm
+/solarweb_scraper
+*.exe
+
+# Persönliche Messdaten
+*.csv
+
+# Enthält Zugangsdaten – niemals committen
+prompt.txt
+
+# Sonstiges
+.DS_Store
+.env
